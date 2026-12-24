@@ -1,0 +1,6 @@
+# Known limitations and blockers
+- Real fleet, operator legal linkage, rates, services, rental policies, website ownership, official brand assets not confirmed. Public directory contact is not owner-approved.
+- Generated hero editorial photo does not match the procedural model exactly; first-stage crossfade is visible. Cabin imagery/real door geometry absent. Low-poly GLB is technical placeholder and not final quality. No third-party model downloaded. A separate generated marketing collage was rejected because it contained unsupported vehicle/price/service claims; not part of this package.
+- Source includes optional GSAP section motion, but compatibility QA deliberately bypassed it; Three.js dependency and sample GLB are not used in current renderer. No verified production build. Native mobile device, screen reader, clipboard, persistence, full loading/error paths and actual network not tested.
+- Concept profile names are illustrative; seat counts are fictional matching inputs; no price calculation beyond duration; no live booking, delivery, payment or contact submission. No customer data requested or transmitted.
+- No licensed real Riga photos, interior photos, official logo, HDRI or manufacturer 3D model included. Actual service and trust content blocked by owner confirmation. Source URLs can change.

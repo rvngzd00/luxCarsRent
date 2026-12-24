@@ -1,0 +1,4 @@
+# Release gates
+Private demo: real React source builds on target machine; no missing images/imports; owner sees a clear concept notice; model selection, drag/range, door, comparison, favorites, matcher, hotspots, localized form and summary work; no real bookings or false claims; 320–2560 widths verified; reduce motion; keyboard accessible; screenshot evidence and error logs. Actual rendered visual quality must be independently reviewed, not declared from unit tests.
+
+Commercial: all private-demo checks plus exact owner-authorized data/brand/media, seamless same-asset hero (no low-poly mismatch), credible vehicle details, approved contacts/policies/privacy/availability, real request service if offered, localization reviewed by native speakers, Safari and Android/iOS device tests, keyboard/screen reader, performance budgets and no unsupported analytics. Do not publish or remove noindex without authorization. If a gate is blocked report it explicitly.

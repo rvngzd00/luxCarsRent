@@ -1,0 +1,14 @@
+V12 Grand Coupe, Super Saloon, Electric Sports Saloon by vinish.dev
+https://vinish.dev/free-3d-models/sports-cars
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adaptations include mesh partitioning, lining, hinge rig, compression, materials, lighting and rendered previews.
+All are illustrative studies. No maker, rental operator or model author endorsement is implied.
+
+Manrope, copyright 2019 The Manrope Project Authors. See /fonts/OFL.txt.
+React, React DOM and Scheduler, Meta and contributors. See react.txt.
+Three.js, including GLTFLoader. See three.txt.
+Meshoptimizer decoder, copyright 2016–2022 Arseny Kapoulkine. See meshoptimizer.txt.
+GSAP and ScrollTrigger 3.15.1, copyright 2026 GreenSock. All rights reserved.
+Subject to the GSAP Standard License at https://gsap.com/standard-license/
+
+Source Serif 4 Italic, Fontsource variable 5.3.2, see /fonts/Source-Serif-OFL.txt.
