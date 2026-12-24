@@ -1,2 +1,0 @@
-# Optional after approval
-Inventory CMS and licensed media pipeline; exact trim/spec sources; quote policy/seasonal pricing; availability calendar and overlap checks; deposit/insurance details; owner inquiry routing with consent, spam protection and retention; booking dashboard; verified reviews; analytics consent; airport/chauffeur/event services only when confirmed; payments only with compliant provider and approved policies; real fleet 360/GLB and dedicated detail pages; SEO and localized URLs after authorized publication. Establish budget and test data ownership first.

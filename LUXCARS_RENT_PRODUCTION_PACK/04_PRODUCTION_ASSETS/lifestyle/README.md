@@ -1,1 +1,0 @@
-No destination photo license was secured. The implemented Riga–Jūrmala decorative route graphic is abstract and not a map, route offering or authentic business location. Replace with owner-approved, licensed city/coast photography if needed.

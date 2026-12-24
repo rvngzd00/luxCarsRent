@@ -1,1 +1,0 @@
-Studio environment is contained in the generated arrival plate. CSS architectural gradients provide offline stage background. For final 3D, acquire licensed HDRI, keep source and credit; no HDRI was downloaded.

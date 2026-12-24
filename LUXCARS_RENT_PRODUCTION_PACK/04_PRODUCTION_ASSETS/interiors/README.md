@@ -1,1 +1,0 @@
-No authentic cabin photography or high-quality interior was confirmed. The prototype contains basic seat geometry only. Obtain interior shoot or exact licensed model; do not represent generated cabins as actual fleet.
